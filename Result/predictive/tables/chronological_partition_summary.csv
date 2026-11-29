@@ -1,0 +1,4 @@
+partition,purpose,observations,operating_dates,first_date,last_date,percentage
+Training,Fit and internally tune candidate models,6768,282,2017-12-01,2018-09-10,79.95
+Validation,Compare models and select the final method,833,35,2018-09-11,2018-10-22,9.84
+Final test,Evaluate the selected model once,864,36,2018-10-23,2018-11-30,10.21

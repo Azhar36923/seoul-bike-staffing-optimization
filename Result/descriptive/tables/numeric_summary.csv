@@ -1,0 +1,11 @@
+variable,observations,missing,mean,standard_deviation,minimum,first_quartile,median,third_quartile,maximum
+dew_point_temperature_c,8760,0,4.074,13.06,-30.6,-4.7,5.1,14.8,27.2
+hour,8760,0,11.5,6.923,0,5.75,11.5,17.25,23
+humidity_percent,8760,0,58.226,20.362,0,42,57,74,98
+rainfall_mm,8760,0,0.149,1.128,0,0,0,0,35
+rented_bike_count,8760,0,704.602,644.997,0,191,504.5,1065.25,3556
+snowfall_cm,8760,0,0.075,0.437,0,0,0,0,8.8
+solar_radiation_mj_m2,8760,0,0.569,0.869,0,0,0.01,0.93,3.52
+temperature_c,8760,0,12.883,11.945,-17.8,3.5,13.7,22.5,39.4
+visibility_10m,8760,0,1436.826,608.299,27,940,1698,2000,2000
+wind_speed_m_s,8760,0,1.725,1.036,0,0.9,1.5,2.3,7.4

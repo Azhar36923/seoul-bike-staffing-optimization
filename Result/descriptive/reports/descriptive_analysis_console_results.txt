@@ -1,0 +1,112 @@
+SEOUL BIKE SHARING DEMAND: DESCRIPTIVE ANALYSIS
+=================================================
+
+DATA STRUCTURE
+# A tibble: 7 × 2
+  measure                            result    
+  <chr>                              <chr>     
+1 Number of rows                     8760      
+2 Number of columns                  16        
+3 Total missing values               0         
+4 Duplicate rows                     0         
+5 Earliest date                      2017-12-01
+6 Latest date                        2018-11-30
+7 Number of zero-rental observations 295       
+
+MISSING VALUES BY VARIABLE
+# A tibble: 16 × 3
+   variable                missing_values missing_percent
+   <chr>                            <dbl>           <dbl>
+ 1 date                                 0               0
+ 2 rented_bike_count                    0               0
+ 3 hour                                 0               0
+ 4 temperature_c                        0               0
+ 5 humidity_percent                     0               0
+ 6 wind_speed_m_s                       0               0
+ 7 visibility_10m                       0               0
+ 8 dew_point_temperature_c              0               0
+ 9 solar_radiation_mj_m2                0               0
+10 rainfall_mm                          0               0
+11 snowfall_cm                          0               0
+12 seasons                              0               0
+13 holiday                              0               0
+14 functioning_day                      0               0
+15 day_of_week                          0               0
+16 month                                0               0
+
+NUMERIC SUMMARY
+# A tibble: 10 × 10
+   variable              observations missing    mean standard_deviation minimum first_quartile  median
+   <chr>                        <dbl>   <dbl>   <dbl>              <dbl>   <dbl>          <dbl>   <dbl>
+ 1 dew_point_temperatur…         8760       0 4.07e+0             13.1     -30.6          -4.7     5.1 
+ 2 hour                          8760       0 1.15e+1              6.92      0             5.75   11.5 
+ 3 humidity_percent              8760       0 5.82e+1             20.4       0            42      57   
+ 4 rainfall_mm                   8760       0 1.49e-1              1.13      0             0       0   
+ 5 rented_bike_count             8760       0 7.05e+2            645.        0           191     504.  
+ 6 snowfall_cm                   8760       0 7.5 e-2              0.437     0             0       0   
+ 7 solar_radiation_mj_m2         8760       0 5.69e-1              0.869     0             0       0.01
+ 8 temperature_c                 8760       0 1.29e+1             11.9     -17.8           3.5    13.7 
+ 9 visibility_10m                8760       0 1.44e+3            608.       27           940    1698   
+10 wind_speed_m_s                8760       0 1.72e+0              1.04      0             0.9     1.5 
+# ℹ 2 more variables: third_quartile <dbl>, maximum <dbl>
+
+ZERO-RENTAL SUMMARY
+# A tibble: 2 × 4
+  functioning_day zero_rentals   observations percent_within_status
+  <fct>           <chr>                 <int>                 <dbl>
+1 No              Zero rentals            295                   100
+2 Yes             More than zero         8465                   100
+
+CORRELATIONS WITH RENTALS
+# A tibble: 9 × 2
+  variable                correlation_with_rentals
+  <chr>                                      <dbl>
+1 temperature_c                              0.563
+2 hour                                       0.425
+3 dew_point_temperature_c                    0.4  
+4 solar_radiation_mj_m2                      0.274
+5 visibility_10m                             0.212
+6 humidity_percent                          -0.202
+7 snowfall_cm                               -0.152
+8 rainfall_mm                               -0.129
+9 wind_speed_m_s                             0.125
+
+OUTLIER SUMMARY
+# A tibble: 1 × 8
+     q1 median    q3   iqr lower_limit upper_limit number_of_outliers outlier_percent
+  <dbl>  <dbl> <dbl> <dbl>       <dbl>       <dbl>              <int>           <dbl>
+1   214    542  1084   870       -1091        2389                152             1.8
+
+SESSION INFORMATION
+R version 4.5.2 (2025-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8 LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/Chicago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] janitor_2.2.1   lubridate_1.9.5 forcats_1.0.1   stringr_1.6.0   dplyr_1.1.4     purrr_1.2.2    
+ [7] readr_2.2.0     tidyr_1.3.2     tibble_3.3.1    ggplot2_4.0.2   tidyverse_2.0.0
+
+loaded via a namespace (and not attached):
+ [1] utf8_1.2.6         generics_0.1.4     stringi_1.8.7      lattice_0.22-9     hms_1.1.4         
+ [6] magrittr_2.0.4     grid_4.5.2         timechange_0.4.0   RColorBrewer_1.1-3 Matrix_1.7-5      
+[11] mgcv_1.9-4         scales_1.4.0       textshaping_1.0.5  cli_3.6.5          rlang_1.1.7       
+[16] crayon_1.5.3       bit64_4.6.0-1      splines_4.5.2      withr_3.0.2        tools_4.5.2       
+[21] parallel_4.5.2     tzdb_0.5.0         vctrs_0.6.5        R6_2.6.1           lifecycle_1.0.5   
+[26] snakecase_0.11.1   bit_4.6.0          vroom_1.7.1        ragg_1.5.2         pkgconfig_2.0.3   
+[31] pillar_1.11.1      gtable_0.3.6       glue_1.8.0         systemfonts_1.3.2  tidyselect_1.2.1  
+[36] rstudioapi_0.18.0  farver_2.1.2       nlme_3.1-169       labeling_0.4.3     compiler_4.5.2    
+[41] S7_0.2.1-1        

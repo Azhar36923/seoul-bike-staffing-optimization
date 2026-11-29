@@ -1,0 +1,2 @@
+q1,median,q3,iqr,lower_limit,upper_limit,number_of_outliers,outlier_percent
+214,542,1084,870,-1091,2389,152,1.8

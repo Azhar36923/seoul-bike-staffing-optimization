@@ -1,0 +1,11 @@
+assumption,base_value,treatment
+Hourly wage,$20 per employee-hour,Scenario assumption
+Productivity,100 rentals per employee-hour,Scenario assumption
+Demand buffer,10%,Tested against 0% and 20%
+Shift lengths,4 hours and 8 hours,Integer decision variables
+Four-hour premium,10%,Scenario assumption
+Eight-hour break,One paid hour,Break after hour 3 or 4
+Availability,Maximum 20 starts per hour,Aggregate availability bound
+Minimum coverage,One employee per hour,Service requirement
+Mean prediction error,-56.25 rentals,Predicted minus actual
+Bias correction,+56.25 rentals,Sensitivity scenario

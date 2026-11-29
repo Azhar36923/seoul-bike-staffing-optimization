@@ -1,0 +1,5 @@
+diagnostic,threshold,flagged_observations,percent_of_training_data
+Absolute standardized residual,3,70,1.0342789598108748
+High leverage,0.012115839243498818,75,1.1081560283687943
+Cook's distance screening threshold,5.91016548463357e-4,383,5.658983451536643
+Cook's distance strong-warning threshold,1,0,0

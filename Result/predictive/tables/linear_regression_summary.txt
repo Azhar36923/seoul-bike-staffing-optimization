@@ -1,0 +1,58 @@
+
+Call:
+lm(formula = prediction_formula, data = training_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1292.84  -238.47   -10.74   205.17  1800.03 
+
+Coefficients:
+                        Estimate Std. Error t value Pr(>|t|)    
+(Intercept)            7.629e+02  4.627e+01  16.486  < 2e-16 ***
+hour_factor1          -9.950e+01  3.206e+01  -3.103 0.001922 ** 
+hour_factor2          -2.045e+02  3.208e+01  -6.374 1.96e-10 ***
+hour_factor3          -2.898e+02  3.210e+01  -9.027  < 2e-16 ***
+hour_factor4          -3.509e+02  3.211e+01 -10.930  < 2e-16 ***
+hour_factor5          -3.377e+02  3.215e+01 -10.505  < 2e-16 ***
+hour_factor6          -1.785e+02  3.218e+01  -5.546 3.03e-08 ***
+hour_factor7           1.042e+02  3.220e+01   3.234 0.001225 ** 
+hour_factor8           4.448e+02  3.241e+01  13.725  < 2e-16 ***
+hour_factor9           7.595e+00  3.303e+01   0.230 0.818160    
+hour_factor10         -2.182e+02  3.420e+01  -6.381 1.88e-10 ***
+hour_factor11         -2.258e+02  3.550e+01  -6.360 2.15e-10 ***
+hour_factor12         -1.948e+02  3.652e+01  -5.333 9.95e-08 ***
+hour_factor13         -2.005e+02  3.693e+01  -5.429 5.86e-08 ***
+hour_factor14         -2.070e+02  3.644e+01  -5.679 1.41e-08 ***
+hour_factor15         -1.304e+02  3.569e+01  -3.654 0.000260 ***
+hour_factor16         -3.323e+00  3.459e+01  -0.096 0.923473    
+hour_factor17          2.632e+02  3.361e+01   7.832 5.53e-15 ***
+hour_factor18          7.133e+02  3.291e+01  21.675  < 2e-16 ***
+hour_factor19          4.954e+02  3.251e+01  15.241  < 2e-16 ***
+hour_factor20          4.452e+02  3.235e+01  13.763  < 2e-16 ***
+hour_factor21          4.426e+02  3.217e+01  13.757  < 2e-16 ***
+hour_factor22          3.463e+02  3.209e+01  10.791  < 2e-16 ***
+hour_factor23          1.143e+02  3.205e+01   3.565 0.000367 ***
+temperature_c          2.195e+01  9.897e-01  22.184  < 2e-16 ***
+humidity_percent      -6.709e+00  3.850e-01 -17.429  < 2e-16 ***
+wind_speed_m_s         9.212e+00  5.204e+00   1.770 0.076721 .  
+visibility_10m        -8.613e-03  1.049e-02  -0.821 0.411505    
+solar_radiation_mj_m2  6.847e+01  1.082e+01   6.330 2.61e-10 ***
+rainfall_mm           -5.941e+01  4.070e+00 -14.596  < 2e-16 ***
+snowfall_cm            4.353e+01  1.207e+01   3.606 0.000313 ***
+seasonsSummer          3.240e+01  1.844e+01   1.757 0.078931 .  
+seasonsAutumn          1.781e+02  2.899e+01   6.143 8.57e-10 ***
+seasonsWinter         -2.259e+02  1.941e+01 -11.641  < 2e-16 ***
+holidayHoliday        -1.143e+02  2.241e+01  -5.100 3.49e-07 ***
+day_of_weekTuesday     4.691e+01  1.731e+01   2.711 0.006733 ** 
+day_of_weekWednesday   5.650e+01  1.748e+01   3.233 0.001231 ** 
+day_of_weekThursday    4.209e+01  1.743e+01   2.414 0.015788 *  
+day_of_weekFriday      8.740e+01  1.724e+01   5.070 4.09e-07 ***
+day_of_weekSaturday   -9.835e+00  1.723e+01  -0.571 0.568200    
+day_of_weekSunday     -5.964e+01  1.717e+01  -3.474 0.000516 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 380.5 on 6727 degrees of freedom
+Multiple R-squared:  0.6553,	Adjusted R-squared:  0.6533 
+F-statistic: 319.7 on 40 and 6727 DF,  p-value: < 2.2e-16
+

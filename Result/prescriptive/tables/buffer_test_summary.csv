@@ -1,0 +1,4 @@
+demand_buffer,daily_cost,test_hours,understaffed_hours,understaffed_hour_percent,test_days,days_with_understaffing,understaffed_day_percent,maximum_staff_shortage
+0,4008,864,407,47.10648148148148,36,34,94.44444444444444,14
+0.1,4360,864,307,35.532407407407405,36,34,94.44444444444444,13
+0.2,4752,864,228,26.38888888888889,36,33,91.66666666666666,11

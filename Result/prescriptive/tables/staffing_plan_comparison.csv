@@ -1,0 +1,4 @@
+staffing_plan,daily_cost,paid_employee_hours,required_employee_hours,excess_paid_hours
+Optimized mixed 4-hour and 8-hour shifts,4360,204,196,8
+Optimized 8-hour shifts only,4640,232,196,36
+Simple fixed staffing at daily peak,6720,336,196,140

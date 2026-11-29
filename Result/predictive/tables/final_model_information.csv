@@ -1,0 +1,9 @@
+item,value
+Selected model,Tuned random forest
+Selection metric,Validation RMSE
+Selected mtry,10
+Number of random-forest trees,500
+Selected tree CP,0.0011118945352918
+Training observations,6768
+Validation observations,833
+Final-test observations,864

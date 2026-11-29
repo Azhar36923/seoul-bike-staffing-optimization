@@ -1,0 +1,17 @@
+variable,missing_values,missing_percent
+date,0,0
+rented_bike_count,0,0
+hour,0,0
+temperature_c,0,0
+humidity_percent,0,0
+wind_speed_m_s,0,0
+visibility_10m,0,0
+dew_point_temperature_c,0,0
+solar_radiation_mj_m2,0,0
+rainfall_mm,0,0
+snowfall_cm,0,0
+seasons,0,0
+holiday,0,0
+functioning_day,0,0
+day_of_week,0,0
+month,0,0

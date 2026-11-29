@@ -1,0 +1,2 @@
+model,evaluation_period,RMSE,MAE,R_squared,mean_prediction_error,underprediction_percent
+Tuned random forest,Final independent test,222.06824768492436,143.62849984567902,0.786035366340335,-56.25115910493831,64.23611111111111

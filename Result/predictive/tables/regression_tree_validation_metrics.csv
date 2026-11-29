@@ -1,0 +1,2 @@
+model,evaluation_period,RMSE,MAE,R_squared,mean_prediction_error,underprediction_percent
+Pruned regression tree,Validation,374.2980817251086,267.58385785179274,0.6862056779315786,-133.64881756804397,66.50660264105642

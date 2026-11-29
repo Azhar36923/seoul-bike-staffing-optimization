@@ -1,0 +1,5 @@
+test,passed
+Optimal solver status,TRUE
+Every hour meets required coverage,TRUE
+Decision variables are nonnegative integers,TRUE
+Hourly start limits are satisfied,TRUE

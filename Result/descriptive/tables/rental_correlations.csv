@@ -1,0 +1,10 @@
+variable,correlation_with_rentals
+temperature_c,0.563
+hour,0.425
+dew_point_temperature_c,0.4
+solar_radiation_mj_m2,0.274
+visibility_10m,0.212
+humidity_percent,-0.202
+snowfall_cm,-0.152
+rainfall_mm,-0.129
+wind_speed_m_s,0.125

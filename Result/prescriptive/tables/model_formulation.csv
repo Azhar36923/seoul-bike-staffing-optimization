@@ -1,0 +1,9 @@
+component,specification
+Decision variables,Employees beginning each permitted shift at each hour
+Variable type,Nonnegative integer
+Objective,Minimize total paid daily labor cost
+Coverage constraints,Scheduled working employees must meet or exceed hourly requirements
+Availability constraints,Total shift starts at each hour cannot exceed 20
+Break constraints,Each eight-hour shift has one paid break after hour 3 or 4
+Shift lengths,Four-hour and eight-hour shifts
+Solution method,Integer linear programming using lpSolve
