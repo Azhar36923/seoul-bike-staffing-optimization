@@ -21,13 +21,59 @@ This project forecasts hourly demand for Seoul's public bike-sharing system and 
 | Compared with fixed peak staffing | Saves $2,360 per day (35.12%) |
 | Demand buffer test | 10% buffer: 35.5% of test hours understaffed; 20% buffer: 26.4% for $392 more per day |
 
+## Key Figures
+
+### Descriptive analysis
+
+**Average rentals by hour:** two commuting peaks, at 8 a.m. and 6 p.m.
+
+<img src="Result/descriptive/charts/hourly_demand.png" width="700">
+
+**Hourly rentals by season:** winter demand is far lower than the other seasons.
+
+<img src="Result/descriptive/charts/seasonal_demand.png" width="700">
+
+### Predictive analysis
+
+**Validation comparison of candidate models:** the tuned random forest has the lowest error.
+
+<img src="Result/predictive/plots/validation_model_comparison.png" width="700">
+
+**Random-forest predictor importance:** hour of day is the strongest predictor, followed by temperature and day of week.
+
+<img src="Result/predictive/plots/random_forest_importance_corrected.png" width="700">
+
+**Actual vs. predicted rentals on the final test period:** R² = 0.786.
+
+<img src="Result/predictive/plots/final_actual_vs_predicted.png" width="700">
+
+### Prescriptive analysis
+
+**Required vs. scheduled staff:** the optimal schedule meets the requirement in every hour.
+
+<img src="Result/prescriptive/plots/required_vs_scheduled_staff.png" width="700">
+
+**Optimal shift starts:** four-hour shifts cover the afternoon and evening peak; eight-hour shifts cover the morning.
+
+<img src="Result/prescriptive/plots/optimal_shift_starts.png" width="700">
+
+**Daily cost of alternative staffing plans:** the optimized mix is the lowest-cost plan.
+
+<img src="Result/prescriptive/plots/staffing_plan_cost_comparison.png" width="700">
+
+**Understaffing on individual test days by demand buffer:** larger buffers reduce, but do not remove, understaffing.
+
+<img src="Result/prescriptive/plots/buffer_understaffing_test.png" width="700">
+
+The final report shows the key figures. All other plots and tables in `Result/` are supporting results produced by the code.
+
 ## Repository Structure
 
 ```
-├── code/
-│   ├── Descriptive_Analysis.R
-│   ├── Predictive_Analysis.R
-│   └── Prescriptive_Analysis.R
+├── Code/
+│   ├── 01_descriptive_analysis.R
+│   ├── 02_predictive_analysis.R
+│   └── 03_prescriptive_analysis.R
 ├── data/
 │   ├── raw/          SeoulBikeData.csv (original dataset)
 │   └── cleaned/      SeoulBikeData_Cleaned.csv (created by the descriptive script)
@@ -35,10 +81,8 @@ This project forecasts hourly demand for Seoul's public bike-sharing system and 
 │   ├── descriptive/  tables, charts, reports
 │   ├── predictive/   tables, plots, test predictions, hourly forecast, final model
 │   └── prescriptive/ tables, plots, models
-└── report/           Final analysis and stage reports (PDF)
+└── Report/           Proposal, work plan, stage reports, final analysis, executive summary (PDF)
 ```
-
-The final report shows the key figures. All other plots and tables in `Result/` are supporting results produced by the code.
 
 ## How to Run
 
@@ -52,9 +96,9 @@ The final report shows the key figures. All other plots and tables in `Result/` 
 
 3. Update the folder paths in **section 2** of each script to match the location on your computer.
 4. Run the scripts in this order:
-   1. `Descriptive_Analysis.R`
-   2. `Predictive_Analysis.R` (takes about 5–8 minutes because of random-forest tuning)
-   3. `Prescriptive_Analysis.R`
+   1. `Code/01_descriptive_analysis.R`
+   2. `Code/02_predictive_analysis.R` (takes about 5–8 minutes because of random-forest tuning)
+   3. `Code/03_prescriptive_analysis.R`
 
 Each script uses the outputs of the previous one. Random steps use fixed seeds, so the results are reproducible.
 
@@ -67,6 +111,16 @@ Each script uses the outputs of the previous one. Random steps use fixed seeds, 
 - **Sensitivity analysis:** 108 scenarios across wages, productivity, demand buffers, forecast-bias correction, and shift structure.
 
 Wage, productivity, and buffer values are planning assumptions, not measured operating data.
+
+## Reports
+
+- [Final Analysis](Report/06_Final_Analysis.pdf)
+- [Executive Summary](Report/07_Executive_Summary.pdf)
+- [Descriptive Analysis](Report/03_Descriptive_Analysis.pdf)
+- [Predictive Analysis](Report/04_Predictive_Analysis.pdf)
+- [Prescriptive Analysis](Report/05_Prescriptive_Analysis.pdf)
+- [Project Proposal](Report/01_Project_Proposal.pdf)
+- [Work Plan](Report/02_Work_Plan.pdf)
 
 ## Data Source
 
